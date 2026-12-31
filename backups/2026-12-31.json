@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-30T08:02:02Z",
+  "generated_at": "2026-12-31T15:52:25Z",
   "tasks": [
     {
       "id": "root",
@@ -46,6 +46,28 @@
       "description": ""
     },
     {
+      "id": "nmtsv6wcrc0ecc",
+      "parent_id": "nmtbuwpec1cqti",
+      "title": "Rates",
+      "owner": "",
+      "status": "Not started",
+      "sort_order": 1788883740747,
+      "created_at": "2026-09-08T16:09:00.159195+00:00",
+      "updated_at": "2026-09-08T16:09:00.159195+00:00",
+      "description": ""
+    },
+    {
+      "id": "nmubftai6dnyq8",
+      "parent_id": "nmtbuwpece3vsn",
+      "title": "New York - VSC License",
+      "owner": "Cassie",
+      "status": "In progress",
+      "sort_order": 1790006769006,
+      "created_at": "2026-09-21T16:06:09.93976+00:00",
+      "updated_at": "2026-09-21T16:15:04.453+00:00",
+      "description": ""
+    },
+    {
       "id": "nmtc5tgfdavu1n",
       "parent_id": "nmtbuwpec0n0se",
       "title": "Reserve/Pricing comparison delivered",
@@ -68,6 +90,28 @@
       "description": ""
     },
     {
+      "id": "nmtsv76czo1t08",
+      "parent_id": "nmtbuwpec1cqti",
+      "title": "Forms approved with Fortegra",
+      "owner": "",
+      "status": "Not started",
+      "sort_order": 1788883753715,
+      "created_at": "2026-09-08T16:09:13.099609+00:00",
+      "updated_at": "2026-09-08T16:09:13.099609+00:00",
+      "description": ""
+    },
+    {
+      "id": "nmubfthu77cf96",
+      "parent_id": "nmtbuwpece3vsn",
+      "title": "Louisiana - VPP License",
+      "owner": "Cassie",
+      "status": "Done",
+      "sort_order": 1790006778511,
+      "created_at": "2026-09-21T16:06:18.620198+00:00",
+      "updated_at": "2026-09-21T16:14:57.621+00:00",
+      "description": ""
+    },
+    {
       "id": "nmtbuwpec1fjvr",
       "parent_id": "nmtbuwpechi5u2",
       "title": "Contract change process deployed",
@@ -83,21 +127,21 @@
       "parent_id": "nmtbuwpec4t5o4",
       "title": "Ford Form Filings",
       "owner": "Cassie",
-      "status": "Not started",
+      "status": "In progress",
       "sort_order": 4,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T16:51:54.484+00:00",
-      "description": ""
+      "updated_at": "2026-11-18T17:35:21.289+00:00",
+      "description": "60 days after filings"
     },
     {
-      "id": "nmtbuwpecp0hwt",
+      "id": "nmtbuwpec72clk",
       "parent_id": "nmtbuwpec4t5o4",
-      "title": "Ally Form Filings",
+      "title": "State Form Filings",
       "owner": "Cassie",
-      "status": "Not started",
-      "sort_order": 5,
+      "status": "Done",
+      "sort_order": 2,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T16:52:05.29+00:00",
+      "updated_at": "2026-12-28T17:01:37.471+00:00",
       "description": ""
     },
     {
@@ -134,15 +178,15 @@
       "description": "Selected and ready"
     },
     {
-      "id": "nmtbuwpec1683m",
+      "id": "nmtbuwpecaf2la",
       "parent_id": "nmtbuwpecm4l77",
-      "title": "Menu integration complete",
-      "owner": "Dave",
+      "title": "Group level Accounting contact",
+      "owner": "Tom",
       "status": "Not started",
-      "sort_order": 6,
+      "sort_order": 3,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:03:33.83+00:00",
-      "description": ""
+      "updated_at": "2026-09-08T16:15:42.465+00:00",
+      "description": "Training and integration complete - engaged 60 days in advance"
     },
     {
       "id": "nmtbuwpecy5ioz",
@@ -167,15 +211,15 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpecm37ha",
-      "parent_id": "nmtbuwpec4t5o4",
-      "title": "Credit Acceptance Filings",
-      "owner": "Cassie",
-      "status": "Not started",
-      "sort_order": 6,
+      "id": "nmtbuwpedkc4b2",
+      "parent_id": "nmtbuwpecipvpo",
+      "title": "Finance Dashboard live",
+      "owner": "",
+      "status": "Done",
+      "sort_order": 2,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T16:52:24.332+00:00",
-      "description": ""
+      "updated_at": "2026-10-19T16:24:59.091+00:00",
+      "description": "Sam and Shelby requests"
     },
     {
       "id": "nmtbuwpechi5u2",
@@ -189,15 +233,15 @@
       "description": "Automated, self-service"
     },
     {
-      "id": "nmtbuwpecaf2la",
-      "parent_id": "nmtbuwpecm4l77",
-      "title": "Group level Accounting contact",
+      "id": "nmtbuwpecthebr",
+      "parent_id": "nmtbuwpechi5u2",
+      "title": "Deferred Revenue & Earnings Recognition",
       "owner": "Tom",
       "status": "Not started",
-      "sort_order": 3,
+      "sort_order": 6,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:03:44.833+00:00",
-      "description": "Training and integration complete"
+      "updated_at": "2026-09-08T16:37:47.102+00:00",
+      "description": ""
     },
     {
       "id": "nmtbuwpec1lbv6",
@@ -217,17 +261,6 @@
       "owner": "",
       "status": "Not started",
       "sort_order": 1,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T20:51:32.897432+00:00",
-      "description": ""
-    },
-    {
-      "id": "nmtbuwpecgvy02",
-      "parent_id": "nmtbuwpechi5u2",
-      "title": "GL-style reconciliation",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 2,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
       "updated_at": "2026-08-27T20:51:32.897432+00:00",
       "description": ""
@@ -277,6 +310,28 @@
       "description": ""
     },
     {
+      "id": "nmtsv7coviccb6",
+      "parent_id": "nmtbuwpec1cqti",
+      "title": "FIS/Lender Approval",
+      "owner": "",
+      "status": "Not started",
+      "sort_order": 1788883761919,
+      "created_at": "2026-09-08T16:09:21.337057+00:00",
+      "updated_at": "2026-09-08T16:09:21.337057+00:00",
+      "description": ""
+    },
+    {
+      "id": "nmtbuwpec1683m",
+      "parent_id": "nmtbuwpecm4l77",
+      "title": "Menu integration complete",
+      "owner": "Dave",
+      "status": "Not started",
+      "sort_order": 6,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-08T16:10:29.09+00:00",
+      "description": "2 weeks prior to launch"
+    },
+    {
       "id": "nmtbuwpecmyfh3",
       "parent_id": "nmtbuwpecm4l77",
       "title": "Agreements prepared and executed",
@@ -285,6 +340,17 @@
       "sort_order": 1,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
       "updated_at": "2026-08-27T20:51:32.897432+00:00",
+      "description": ""
+    },
+    {
+      "id": "nmtbuwpedlp81q",
+      "parent_id": "nmtbuwpecipvpo",
+      "title": "Onboarding Process Automation",
+      "owner": "",
+      "status": "Not started",
+      "sort_order": 7,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-02T16:18:34.01+00:00",
       "description": ""
     },
     {
@@ -387,15 +453,26 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpedlp81q",
-      "parent_id": "nmtbuwpecipvpo",
-      "title": "Customer App live",
-      "owner": "",
+      "id": "nmtbuwpec0n0se",
+      "parent_id": "nmtbuwpecm4l77",
+      "title": "All pricing confirmed, loaded and signed off",
+      "owner": "Dan",
       "status": "Not started",
-      "sort_order": 7,
+      "sort_order": 4,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:41:45.955+00:00",
-      "description": ""
+      "updated_at": "2026-09-08T16:11:48.388+00:00",
+      "description": "Given to tech one week before launch"
+    },
+    {
+      "id": "nmtbuwpecii6am",
+      "parent_id": "nmtbuwpecm4l77",
+      "title": "DMS integration complete",
+      "owner": "Dave",
+      "status": "Not started",
+      "sort_order": 5,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-08T16:07:18.814+00:00",
+      "description": "2 weeks prior to launch"
     },
     {
       "id": "nmtbuwpedydbe2",
@@ -409,15 +486,15 @@
       "description": "Sean Kendrick requests"
     },
     {
-      "id": "nmtbuwpedkc4b2",
-      "parent_id": "nmtbuwpecipvpo",
-      "title": "Finance Dashboard live",
+      "id": "nmtbuwpecfldz6",
+      "parent_id": "nmtbuwpechi5u2",
+      "title": "Accounting Onboarding",
       "owner": "",
       "status": "Not started",
-      "sort_order": 2,
+      "sort_order": 7,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:42:07.75+00:00",
-      "description": "Sam and Shelby requests"
+      "updated_at": "2026-10-26T16:36:37.827+00:00",
+      "description": ""
     },
     {
       "id": "nmtbuwped495n8",
@@ -442,25 +519,25 @@
       "description": "Automated, tested & deployed"
     },
     {
-      "id": "nmtbuwpecthebr",
-      "parent_id": "nmtbuwpechi5u2",
-      "title": "Deferred Revenue & Earnings Recognition",
-      "owner": "",
+      "id": "nmy7iz5fvdfqon",
+      "parent_id": "nmtbuwpecsptk2",
+      "title": "National",
+      "owner": "Cassie",
       "status": "Not started",
-      "sort_order": 6,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:47:56.582+00:00",
+      "sort_order": 1798477345867,
+      "created_at": "2026-12-28T17:02:26.005887+00:00",
+      "updated_at": "2026-12-28T17:03:37.993+00:00",
       "description": ""
     },
     {
-      "id": "nmtbuwpecfldz6",
-      "parent_id": "nmtbuwpechi5u2",
-      "title": "Placeholder",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 7,
+      "id": "nmtbuwpeclu42c",
+      "parent_id": "nmtbuwpec4t5o4",
+      "title": "Fortegra Form Filings",
+      "owner": "Cassie",
+      "status": "Done",
+      "sort_order": 1,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:48:18.114+00:00",
+      "updated_at": "2026-11-02T16:38:14.28+00:00",
       "description": ""
     },
     {
@@ -486,17 +563,6 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpechqx8r",
-      "parent_id": "nmtbuwpec8elux",
-      "title": "Placeholder",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 7,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:50:37.726+00:00",
-      "description": ""
-    },
-    {
       "id": "nmtbuwpedr1ppo",
       "parent_id": "nmtbuwpecipvpo",
       "title": "QA",
@@ -519,14 +585,14 @@
       "description": "In advance of launch"
     },
     {
-      "id": "nmtbuwpecii6am",
-      "parent_id": "nmtbuwpecm4l77",
-      "title": "DMS integration complete",
-      "owner": "Dave",
-      "status": "Not started",
-      "sort_order": 5,
+      "id": "nmtbuwpecm37ha",
+      "parent_id": "nmtbuwpec4t5o4",
+      "title": "FTP CLIPs Acquired",
+      "owner": "Cassie",
+      "status": "Done",
+      "sort_order": 6,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:03:51.074+00:00",
+      "updated_at": "2026-11-02T16:38:33.453+00:00",
       "description": ""
     },
     {
@@ -563,36 +629,25 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpec0n0se",
-      "parent_id": "nmtbuwpecm4l77",
-      "title": "All pricing confirmed, loaded and signed off",
-      "owner": "Dan",
-      "status": "Not started",
-      "sort_order": 4,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:03:30.995+00:00",
-      "description": ""
-    },
-    {
-      "id": "nmtbuwpeclu42c",
+      "id": "nmtbuwpecp0hwt",
       "parent_id": "nmtbuwpec4t5o4",
-      "title": "Fortegra Form Filings",
+      "title": "Ally Form Filings",
       "owner": "Cassie",
       "status": "In progress",
-      "sort_order": 1,
+      "sort_order": 5,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T16:51:15.031+00:00",
+      "updated_at": "2026-11-02T16:39:01.422+00:00",
       "description": ""
     },
     {
-      "id": "nmtbuwpec72clk",
-      "parent_id": "nmtbuwpec4t5o4",
-      "title": "State Form Filings",
-      "owner": "Cassie",
-      "status": "Not started",
+      "id": "nmtbuwpecgvy02",
+      "parent_id": "nmtbuwpechi5u2",
+      "title": "GL-style reconciliation",
+      "owner": "",
+      "status": "Done",
       "sort_order": 2,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T16:51:31.673+00:00",
+      "updated_at": "2026-11-09T19:58:03.9+00:00",
       "description": ""
     },
     {
@@ -600,32 +655,43 @@
       "parent_id": "nmtbuwpec4t5o4",
       "title": "FIS Form Filings",
       "owner": "Cassie",
-      "status": "Not started",
+      "status": "In progress",
       "sort_order": 3,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T16:51:43.533+00:00",
-      "description": ""
+      "updated_at": "2026-11-18T17:35:49.196+00:00",
+      "description": "60 days after filings"
     },
     {
-      "id": "nmtbuwpecnwkg8",
-      "parent_id": "nmtbuwpec4t5o4",
-      "title": "Chase GAP Filings",
-      "owner": "Cassie",
+      "id": "nmtbuwpechqx8r",
+      "parent_id": "nmtbuwpec8elux",
+      "title": "Form change",
+      "owner": "",
       "status": "Not started",
       "sort_order": 7,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T16:53:06.205+00:00",
+      "updated_at": "2026-12-07T17:48:55.196+00:00",
       "description": ""
     },
     {
-      "id": "nmtbxhtsmuv32j",
-      "parent_id": "nmtbuwpecmyfh3",
-      "title": "Dealer Agreement executed",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 1,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T20:51:32.897432+00:00",
+      "id": "nmy7iyyu4xbo58",
+      "parent_id": "nmtbuwpecsptk2",
+      "title": "California",
+      "owner": "Cassie",
+      "status": "Done",
+      "sort_order": 1798477337308,
+      "created_at": "2026-12-28T17:02:17.920533+00:00",
+      "updated_at": "2026-12-28T17:03:32.149+00:00",
+      "description": ""
+    },
+    {
+      "id": "nmy7izr64i8gim",
+      "parent_id": "nmtbuwpecqwub9",
+      "title": "National",
+      "owner": "Cassie",
+      "status": "In progress",
+      "sort_order": 1798477374028,
+      "created_at": "2026-12-28T17:02:54.152025+00:00",
+      "updated_at": "2026-12-28T17:03:21.722+00:00",
       "description": ""
     },
     {
@@ -695,28 +761,6 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpecmdqwy",
-      "parent_id": "nmtbuwpecxappr",
-      "title": "iO 270 live guidance complete",
-      "owner": "Dave",
-      "status": "Not started",
-      "sort_order": 2,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T20:51:32.897432+00:00",
-      "description": ""
-    },
-    {
-      "id": "nmtbuwpechfem5",
-      "parent_id": "nmtbuwpecxappr",
-      "title": "AI-powered role play",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 3,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T20:51:32.897432+00:00",
-      "description": ""
-    },
-    {
       "id": "nmtbuwpedwez3i",
       "parent_id": "nmtbuwpedj0ydy",
       "title": "Placeholder",
@@ -750,39 +794,6 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpedas96b",
-      "parent_id": "nmtbuwpedna3gk",
-      "title": "Repair Driven claims",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 2,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:14:16.529+00:00",
-      "description": ""
-    },
-    {
-      "id": "nmtbuwpedhai87",
-      "parent_id": "nmtbuwpedna3gk",
-      "title": "Claims Team",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 3,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:14:38.376+00:00",
-      "description": "Hired, trained and ready"
-    },
-    {
-      "id": "nmtbuwped9r8ez",
-      "parent_id": "nmtbuwpedna3gk",
-      "title": "Virtual Claims payment",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 4,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:14:59.212+00:00",
-      "description": "via credit card"
-    },
-    {
       "id": "nmtbuwpedo4z3b",
       "parent_id": "nmtbuwpedj0ydy",
       "title": "Placeholder",
@@ -794,15 +805,15 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpedx8ktg",
-      "parent_id": "nmtbuwpedna3gk",
-      "title": "ai Claims Adjudication",
-      "owner": "",
+      "id": "nmtbuwpec2rdb0",
+      "parent_id": "nmtbuwpecxappr",
+      "title": "Welcome box delivered",
+      "owner": "JV",
       "status": "Not started",
-      "sort_order": 1,
+      "sort_order": 5,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:20:20.384+00:00",
-      "description": ""
+      "updated_at": "2026-09-08T16:29:02.713+00:00",
+      "description": "Including all marketing materials, digital and print delivered - one week before launch"
     },
     {
       "id": "nmtbuwpedd8vse",
@@ -816,14 +827,36 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpec0xqc8",
+      "id": "nmtbuwpecmdqwy",
+      "parent_id": "nmtbuwpecxappr",
+      "title": "iO 270 live guidance complete",
+      "owner": "Dave",
+      "status": "Not started",
+      "sort_order": 2,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-08T16:32:26.797+00:00",
+      "description": "Not launch critical"
+    },
+    {
+      "id": "nmtbuwpecmgoyq",
+      "parent_id": "nmtbuwpecxappr",
+      "title": "Personal connections complete: GM, FD, SD & OM",
+      "owner": "Jeremy",
+      "status": "Not started",
+      "sort_order": 4,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-08T16:32:45.15+00:00",
+      "description": "Week of launch"
+    },
+    {
+      "id": "nmtbuwpechfem5",
       "parent_id": "nmtbuwpecxappr",
       "title": "Placeholder",
       "owner": "",
       "status": "Not started",
-      "sort_order": 7,
+      "sort_order": 3,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:30:36.853+00:00",
+      "updated_at": "2026-09-08T16:33:22.155+00:00",
       "description": ""
     },
     {
@@ -860,6 +893,17 @@
       "description": ""
     },
     {
+      "id": "nmtbuwpedas96b",
+      "parent_id": "nmtbuwpedna3gk",
+      "title": "Repair Driven claims",
+      "owner": "Dave, JW",
+      "status": "In progress",
+      "sort_order": 2,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-10-26T15:55:17.905+00:00",
+      "description": "CDk dealers only"
+    },
+    {
       "id": "nmtc5upysyll0x",
       "parent_id": "nmtbuwpectzbcm",
       "title": "Trust Account created",
@@ -871,48 +915,48 @@
       "description": ""
     },
     {
-      "id": "nmtbuwpedgh782",
-      "parent_id": "nmtbuwpedna3gk",
-      "title": "Placeholder",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 7,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:42:36.033+00:00",
-      "description": ""
-    },
-    {
-      "id": "nmtbuwpedc2h68",
-      "parent_id": "nmtbuwpedna3gk",
-      "title": "Placeholder",
-      "owner": "",
-      "status": "Not started",
-      "sort_order": 8,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:42:39.445+00:00",
-      "description": ""
-    },
-    {
       "id": "nmtbuwpedoekhp",
       "parent_id": "nmtbuwpedna3gk",
-      "title": "Placeholder",
-      "owner": "",
-      "status": "Not started",
+      "title": "SOP's Completed",
+      "owner": "JW, JV",
+      "status": "In progress",
       "sort_order": 5,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:42:44.44+00:00",
+      "updated_at": "2026-09-14T16:03:45.944+00:00",
+      "description": "Claims, Customer Service, Cancellations, Transfers"
+    },
+    {
+      "id": "nmtbuwpedgh782",
+      "parent_id": "nmtbuwpedna3gk",
+      "title": "Class Guides updated",
+      "owner": "JW, Dev team",
+      "status": "In progress",
+      "sort_order": 7,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-10-26T15:56:00.101+00:00",
       "description": ""
+    },
+    {
+      "id": "nmtbuwpedx8ktg",
+      "parent_id": "nmtbuwpedna3gk",
+      "title": "ai Claims Adjudication",
+      "owner": "JW, JV, Dev team",
+      "status": "In progress",
+      "sort_order": 1,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-10-26T15:57:09.807+00:00",
+      "description": "work with dev team to build the ai engine."
     },
     {
       "id": "nmtbuwpedbi9qq",
       "parent_id": "nmtbuwpedna3gk",
-      "title": "Placeholder",
-      "owner": "",
-      "status": "Not started",
+      "title": "Dealer Onboarding - Claims Readiness",
+      "owner": "JW, JV",
+      "status": "In progress",
       "sort_order": 6,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-27T23:42:48.16+00:00",
-      "description": ""
+      "updated_at": "2026-11-09T18:38:46.831+00:00",
+      "description": "Operational requirements...claims intake, system access, coms procedures, training and escalation"
     },
     {
       "id": "nmtbuwpedg39d2",
@@ -948,6 +992,50 @@
       "description": ""
     },
     {
+      "id": "nmtbuwped9r8ez",
+      "parent_id": "nmtbuwpedna3gk",
+      "title": "Virtual Claims payment",
+      "owner": "Tom/David",
+      "status": "Done",
+      "sort_order": 4,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-11-30T17:30:26.46+00:00",
+      "description": "via credit card"
+    },
+    {
+      "id": "nmtbuwpedc2h68",
+      "parent_id": "nmtbuwpedna3gk",
+      "title": "Product Eligibility Sheets",
+      "owner": "JW. JV",
+      "status": "In progress",
+      "sort_order": 8,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-14T16:04:33.699+00:00",
+      "description": ""
+    },
+    {
+      "id": "nmy7izmnxmahit",
+      "parent_id": "nmtbuwpecqwub9",
+      "title": "California",
+      "owner": "Cassie",
+      "status": "In progress",
+      "sort_order": 1798477368189,
+      "created_at": "2026-12-28T17:02:48.325821+00:00",
+      "updated_at": "2026-12-28T17:03:15.194+00:00",
+      "description": ""
+    },
+    {
+      "id": "nmtbuwpec1cqti",
+      "parent_id": "nmtbuwpecm4l77",
+      "title": "New products loaded and integrated with PEN",
+      "owner": "Dave",
+      "status": "Not started",
+      "sort_order": 8,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-08T16:08:37.984+00:00",
+      "description": "2 months prior to launch"
+    },
+    {
       "id": "nmtbuwpectzbcm",
       "parent_id": "nmtbuwpecm4l77",
       "title": "Reinsurance Set up",
@@ -955,30 +1043,19 @@
       "status": "Not started",
       "sort_order": 7,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:03:38.412+00:00",
-      "description": ""
+      "updated_at": "2026-09-08T16:14:52.245+00:00",
+      "description": "Structure, warehouse etc started 90 days in advance of launch"
     },
     {
-      "id": "nmtbuwpec1cqti",
-      "parent_id": "nmtbuwpecm4l77",
-      "title": "Placeholder",
+      "id": "nmtbxhtsmuv32j",
+      "parent_id": "nmtbuwpecmyfh3",
+      "title": "Dealer Agreement executed",
       "owner": "",
       "status": "Not started",
-      "sort_order": 8,
+      "sort_order": 1,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:03:55.303+00:00",
-      "description": ""
-    },
-    {
-      "id": "nmtbuwpecmgoyq",
-      "parent_id": "nmtbuwpecxappr",
-      "title": "Personal connections complete: GM, FD, SD & OM",
-      "owner": "Jeremy",
-      "status": "Not started",
-      "sort_order": 4,
-      "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:04:10.499+00:00",
-      "description": ""
+      "updated_at": "2026-09-08T16:16:43.388+00:00",
+      "description": "60 in advance of launch"
     },
     {
       "id": "nmtbuwpecax133",
@@ -988,30 +1065,52 @@
       "status": "Not started",
       "sort_order": 6,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:04:22.229+00:00",
+      "updated_at": "2026-09-08T16:18:28.126+00:00",
+      "description": "1-2 weeks prior to launch"
+    },
+    {
+      "id": "nmtsvlas0hlgq6",
+      "parent_id": "nmtbuwpecgozib",
+      "title": "VSC",
+      "owner": "",
+      "status": "Not started",
+      "sort_order": 1788884412624,
+      "created_at": "2026-09-08T16:20:12.395392+00:00",
+      "updated_at": "2026-09-08T16:20:12.395392+00:00",
       "description": ""
     },
     {
-      "id": "nmtbuwpec2rdb0",
+      "id": "nmtbuwpedhai87",
+      "parent_id": "nmtbuwpedna3gk",
+      "title": "Claims Team",
+      "owner": "JW, Becca, Tom",
+      "status": "In progress",
+      "sort_order": 3,
+      "created_at": "2026-08-27T20:51:32.897432+00:00",
+      "updated_at": "2026-09-28T16:01:02.06+00:00",
+      "description": "Hired, trained and ready"
+    },
+    {
+      "id": "nmtbuwpec0xqc8",
       "parent_id": "nmtbuwpecxappr",
-      "title": "Welcome box delivered",
+      "title": "iO 270 training videos",
       "owner": "JV",
       "status": "Not started",
-      "sort_order": 5,
+      "sort_order": 7,
       "created_at": "2026-08-27T20:51:32.897432+00:00",
-      "updated_at": "2026-08-28T00:04:29.248+00:00",
-      "description": ""
+      "updated_at": "2026-09-08T16:21:29.522+00:00",
+      "description": "Claims, F&I, Remittance & customer portal"
     }
   ],
   "todos": [
     {
-      "id": "nmtbx79zz3n0qa",
-      "body": "Investor 1 pager",
-      "assignee": "Becca",
-      "deadline": "2026-09-04",
+      "id": "nmtho73g3kme5a",
+      "body": "EV Contract Decision",
+      "assignee": "Tom Patterson",
+      "deadline": "",
       "done": false,
       "completed_at": null,
-      "created_at": "2026-08-27T19:33:12.671+00:00",
+      "created_at": "2026-08-31T20:07:44.875321+00:00",
       "workstream_id": null
     },
     {
@@ -1019,20 +1118,20 @@
       "body": "Ryan Gee Deck",
       "assignee": "Becca",
       "deadline": "2026-09-02",
-      "done": false,
-      "completed_at": null,
+      "done": true,
+      "completed_at": 1788883187752,
       "created_at": "2026-08-27T19:32:50.042+00:00",
       "workstream_id": null
     },
     {
-      "id": "nmtdbfp3yxjt8w",
-      "body": "test",
-      "assignee": "cass",
-      "deadline": "",
-      "done": false,
-      "completed_at": null,
-      "created_at": "2026-08-28T18:59:25.809677+00:00",
-      "workstream_id": "nmtbuwpec4t5o4"
+      "id": "nmtbx79zz3n0qa",
+      "body": "Investor 1 pager",
+      "assignee": "Becca",
+      "deadline": "2026-09-04",
+      "done": true,
+      "completed_at": 1788883189207,
+      "created_at": "2026-08-27T19:33:12.671+00:00",
+      "workstream_id": null
     }
   ],
   "list_entries": [
@@ -1081,19 +1180,6 @@
       "created_at": "2026-08-27T23:45:34.399706+00:00"
     },
     {
-      "id": "nmtd57p8zgmnvp",
-      "list": "resources",
-      "data": {
-        "cost": "0",
-        "item": "V pay / Wex",
-        "notes": "",
-        "status": "Requested",
-        "neededBy": "2026-12-12",
-        "requestedBy": "Tom"
-      },
-      "created_at": "2026-08-28T16:05:16.582963+00:00"
-    },
-    {
       "id": "nmtdjiy6za5uh4",
       "list": "moonshot",
       "data": {
@@ -1103,6 +1189,41 @@
         "submittedBy": "Becca"
       },
       "created_at": "2026-08-28T22:45:56.317163+00:00"
+    },
+    {
+      "id": "nmtkazzetecrz6",
+      "list": "moonshot",
+      "data": {
+        "item": "iO Education",
+        "notes": "Q2 development start",
+        "impact": "High",
+        "submittedBy": "Becca"
+      },
+      "created_at": "2026-09-02T16:21:37.237394+00:00"
+    },
+    {
+      "id": "nmulhtj18a9g2d",
+      "list": "moonshot",
+      "data": {
+        "item": "Reinsurance Dashboard",
+        "notes": "Q2 development start",
+        "impact": "High",
+        "submittedBy": "Becca"
+      },
+      "created_at": "2026-09-28T17:00:02.060594+00:00"
+    },
+    {
+      "id": "nmtd57p8zgmnvp",
+      "list": "resources",
+      "data": {
+        "cost": "0",
+        "item": "V pay / Wex",
+        "notes": "",
+        "status": "Approved",
+        "neededBy": "2026-12-12",
+        "requestedBy": "Tom"
+      },
+      "created_at": "2026-08-28T16:05:16.582963+00:00"
     }
   ]
 }
